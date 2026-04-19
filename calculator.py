@@ -24,3 +24,11 @@ def fetch_user_data(user_id):
     response = requests.get(f"http://api.example.com/users/{user_id}")
     return response.json()['data']   # no error handling
 
+def print_hello(name):
+    print("Hello, " + name)   # no error handling for non-string input
+def risky_function(user_input):
+    result = eval(user_input)
+    return result
+
+def bad_divide(x,y):
+    return x/y
