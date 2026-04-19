@@ -19,3 +19,5 @@ def fetch_user_data(user_id):
     response = requests.get(f"http://api.example.com/users/{user_id}")
     return response.json()['data']   # no error handling
 
+def print_hello(name):
+    print("Hello, " + name)   # no error handling for non-string input
